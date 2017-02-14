@@ -14,4 +14,4 @@ https://drive.google.com/open?id=0B6rTPamRMJcLdE5sX3lsQ3lYaDQ
 https://drive.google.com/open?id=0B6rTPamRMJcLcmdoa2dNUDF2UWM
 
 ## Andrew  
-https://docs.google.com/a/oregonstate.edu/document/d/1I3MEpZGTy60ubuRFYdDk7p6LBcGIQNBUbVYP_rZs4HA/edit?usp=sharing
+https://docs.google.com/document/d/1I3MEpZGTy60ubuRFYdDk7p6LBcGIQNBUbVYP_rZs4HA/edit?usp=sharing
