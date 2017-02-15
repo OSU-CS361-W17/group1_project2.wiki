@@ -1,6 +1,7 @@
 This page contains the paper prototypes for our UI design.
 
 # Final Prototype
+http://imgur.com/a/3jj20
 
 
 # Preliminary Prototypes
